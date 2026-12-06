@@ -85,6 +85,11 @@ post it unchanged. Two details worth knowing:
 - For a rewritten reference the alt text comes from the Markdown; the `#` alt text on the flag only
   applies to files that get appended.
 
+### Terminal/CLI projects
+
+Use the termshot tool at https://github.com/outofcoffee/termshot (the author's own tool) to generate
+screenshots if this is for a terminal/CLI project.
+
 ### Videos
 
 To embed a video as a playable player rather than a link, the reference `![](./demo.mp4)` must be
